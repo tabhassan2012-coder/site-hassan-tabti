@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hamid El Bourakkadi</title>
+  <meta name="description" content="Site académique de Hamid El Bourakkadi, docteur en informatique et enseignant au cycle BTS : biographie, cours, publications, CV et contact.">
+  <meta name="author" content="Hamid El Bourakkadi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hamid El Bourakkadi">
+  <meta property="og:description" content="Site académique de Hamid El Bourakkadi, docteur en informatique et enseignant au cycle BTS : biographie, cours, publications, CV et contact.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="/api/contenu" defer></script>
+  <script src="js/rendu.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a class="marque" href="index.html">
+        <span class="marque__initiales" aria-hidden="true">HE</span>
+        <span>
+          <span class="marque__nom" data-site="nom">Hamid El Bourakkadi</span>
+          <span class="marque__titre" data-site="titre">Docteur en informatique</span>
+        </span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="sr">Menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="index.html" class="actif" aria-current="page">Accueil</a>
+        <a href="enseignement.html">Enseignement</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <noscript><p class="conteneur">Ce site a besoin de JavaScript pour afficher son contenu.</p></noscript>
+    <section class="hero">
+      <div class="conteneur hero__grille">
+        <div>
+          <p class="surtitre" data-site="titre">Docteur en informatique</p>
+          <h1 data-site="nom">Hamid El Bourakkadi</h1>
+          <p class="hero__accroche" data-site="sous_titre">Enseignant au cycle Brevet de Technicien Supérieur (BTS)</p>
+          <ul class="statuts" id="statuts" aria-label="Statut"></ul>
+          <div class="actions">
+            <a class="bouton" href="enseignement.html">Accéder aux cours</a>
+            <a class="bouton bouton--secondaire" href="cv.html">Voir le CV</a>
+          </div>
+        </div>
+        <aside class="carte carte--profil">
+          <div id="photo"></div>
+          <h2 class="carte__titre">Profils académiques</h2>
+          <ul class="liens-pro" id="liens-pro"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur deux-colonnes">
+        <div>
+          <h2>Biographie</h2>
+          <div id="biographie"></div>
+        </div>
+        <div class="pile">
+          <div class="carte">
+            <h3>Domaines de recherche</h3>
+            <ul class="etiquettes" id="domaines-recherche"></ul>
+          </div>
+          <div class="carte">
+            <h3>Domaines d'enseignement</h3>
+            <ul class="etiquettes etiquettes--alt" id="domaines-enseignement"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--teintee" id="section-recentes">
+      <div class="conteneur">
+        <div class="section__entete">
+          <h2>Publications récentes</h2>
+          <a href="publications.html">Toutes les publications →</a>
+        </div>
+        <ol class="liste-pubs" id="dernieres-pubs"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__ligne">
+      <p>© <span id="pied-annee"></span> <span data-site="nom">Hamid El Bourakkadi</span> - <span data-site="titre">Docteur en informatique</span></p>
+      <p class="pied__liens" id="pied-liens"></p>
+    </div>
+  </footer>
+</body>
+</html>

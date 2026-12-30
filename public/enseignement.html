@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enseignement - Hamid El Bourakkadi</title>
+  <meta name="description" content="Supports de cours de Hamid El Bourakkadi au cycle BTS : diaporamas, polycopiés, TD et TP avec corrigés.">
+  <meta name="author" content="Hamid El Bourakkadi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enseignement - Hamid El Bourakkadi">
+  <meta property="og:description" content="Supports de cours de Hamid El Bourakkadi au cycle BTS : diaporamas, polycopiés, TD et TP avec corrigés.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="/api/contenu" defer></script>
+  <script src="js/rendu.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a class="marque" href="index.html">
+        <span class="marque__initiales" aria-hidden="true">HE</span>
+        <span>
+          <span class="marque__nom" data-site="nom">Hamid El Bourakkadi</span>
+          <span class="marque__titre" data-site="titre">Docteur en informatique</span>
+        </span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="sr">Menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="enseignement.html" class="actif" aria-current="page">Enseignement</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <noscript><p class="conteneur">Ce site a besoin de JavaScript pour afficher son contenu.</p></noscript>
+    <section class="bandeau">
+      <div class="conteneur">
+        <h1>Enseignement</h1>
+        <p>Supports de cours organisés par niveau et par matière : diaporamas, polycopiés, travaux dirigés et travaux pratiques avec leurs corrigés.</p>
+        <div class="filtres" role="group" aria-label="Filtrer les supports">
+          <button type="button" class="filtre actif" data-filtre-support="tous">Tous</button>
+          <button type="button" class="filtre" data-filtre-support="diaporama">Diaporamas</button>
+          <button type="button" class="filtre" data-filtre-support="cours">Cours</button>
+          <button type="button" class="filtre" data-filtre-support="td">TD</button>
+          <button type="button" class="filtre" data-filtre-support="tp">TP</button>
+          <button type="button" class="filtre" data-filtre-support="corrige">Corrigés</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur">
+        <nav class="sommaire" id="sommaire" aria-label="Niveaux"></nav>
+        <div id="niveaux"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__ligne">
+      <p>© <span id="pied-annee"></span> <span data-site="nom">Hamid El Bourakkadi</span> - <span data-site="titre">Docteur en informatique</span></p>
+      <p class="pied__liens" id="pied-liens"></p>
+    </div>
+  </footer>
+</body>
+</html>

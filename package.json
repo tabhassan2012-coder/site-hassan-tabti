@@ -1,0 +1,15 @@
+{
+  "name": "site-elbourakkadi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node local.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}

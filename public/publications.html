@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications - Hamid El Bourakkadi</title>
+  <meta name="description" content="Publications de Hamid El Bourakkadi : articles, conférences et thèse, avec PDF et citations BibTeX.">
+  <meta name="author" content="Hamid El Bourakkadi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Publications - Hamid El Bourakkadi">
+  <meta property="og:description" content="Publications de Hamid El Bourakkadi : articles, conférences et thèse, avec PDF et citations BibTeX.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="/api/contenu" defer></script>
+  <script src="js/rendu.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a class="marque" href="index.html">
+        <span class="marque__initiales" aria-hidden="true">HE</span>
+        <span>
+          <span class="marque__nom" data-site="nom">Hamid El Bourakkadi</span>
+          <span class="marque__titre" data-site="titre">Docteur en informatique</span>
+        </span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="sr">Menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="enseignement.html">Enseignement</a>
+        <a href="publications.html" class="actif" aria-current="page">Publications</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <noscript><p class="conteneur">Ce site a besoin de JavaScript pour afficher son contenu.</p></noscript>
+    <section class="bandeau">
+      <div class="conteneur">
+        <h1>Publications</h1>
+        <p>Articles de revue, communications et thèse. Chaque référence peut être exportée au format BibTeX.</p>
+        <form class="filtres-pubs" role="search" onsubmit="return false">
+          <label><span>Année</span><select id="filtre-annee"></select></label>
+          <label><span>Type</span><select id="filtre-type"></select></label>
+          <label class="recherche">
+            <span>Rechercher</span>
+            <input id="filtre-texte" type="search" placeholder="Titre, co-auteur, revue…">
+          </label>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur">
+        <p class="compteur" aria-live="polite"><span id="nb-pubs">0</span> publication(s)</p>
+        <ol class="publications" id="liste-publications"></ol>
+        <p id="aucune-pub" class="discret" hidden>Aucune publication ne correspond à ces critères.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__ligne">
+      <p>© <span id="pied-annee"></span> <span data-site="nom">Hamid El Bourakkadi</span> - <span data-site="titre">Docteur en informatique</span></p>
+      <p class="pied__liens" id="pied-liens"></p>
+    </div>
+  </footer>
+</body>
+</html>

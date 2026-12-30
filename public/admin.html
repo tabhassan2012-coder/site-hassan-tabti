@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Administration du site</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <script src="/js/admin.js" type="module"></script>
+</head>
+<body class="admin">
+  <main id="connexion" class="connexion" hidden>
+    <form id="form-connexion" class="carte formulaire">
+      <h1>Administration</h1>
+      <input type="text" name="utilisateur" value="admin" autocomplete="username" hidden>
+      <label>Mot de passe
+        <input type="password" name="mot_de_passe" required autocomplete="123456789987654321">
+      </label>
+      <p class="erreur" role="alert" hidden></p>
+      <button class="bouton" type="submit">Se connecter</button>
+      <a href="/">Retour au site</a>
+    </form>
+  </main>
+
+  <div id="application" hidden>
+    <header class="barre">
+      <button type="button" id="ouvrir-menu" class="bouton bouton--petit bouton--secondaire" aria-expanded="false" aria-controls="menu">Rubriques</button>
+      <strong>Administration</strong>
+      <span class="barre__actions">
+        <a href="/" target="_blank" rel="noopener">Voir le site</a>
+        <button type="button" id="deconnexion" class="bouton bouton--petit bouton--secondaire">Se déconnecter</button>
+      </span>
+    </header>
+    <p id="essai" class="essai" hidden>Base d'essai de cet ordinateur : ce que vous saisissez ici n'apparaît pas sur le site en ligne. Pour le modifier, ouvrez /admin sur l'adresse du site en ligne.</p>
+    <div class="espace">
+      <nav id="menu" class="menu" aria-label="Rubriques"></nav>
+      <main id="rubrique" class="rubrique" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog id="fenetre" aria-labelledby="fenetre-titre"></dialog>
+  <p id="message" class="message" role="status"></p>
+</body>
+</html>

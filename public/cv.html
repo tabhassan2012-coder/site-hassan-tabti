@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curriculum vitæ - Hamid El Bourakkadi</title>
+  <meta name="description" content="Site académique de Hamid El Bourakkadi, docteur en informatique et enseignant au cycle BTS : biographie, cours, publications, CV et contact.">
+  <meta name="author" content="Hamid El Bourakkadi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Curriculum vitæ - Hamid El Bourakkadi">
+  <meta property="og:description" content="Site académique de Hamid El Bourakkadi, docteur en informatique et enseignant au cycle BTS : biographie, cours, publications, CV et contact.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="/api/contenu" defer></script>
+  <script src="js/rendu.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__ligne">
+      <a class="marque" href="index.html">
+        <span class="marque__initiales" aria-hidden="true">HE</span>
+        <span>
+          <span class="marque__nom" data-site="nom">Hamid El Bourakkadi</span>
+          <span class="marque__titre" data-site="titre">Docteur en informatique</span>
+        </span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="sr">Menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="enseignement.html">Enseignement</a>
+        <a href="publications.html">Publications</a>
+        <a href="cv.html" class="actif" aria-current="page">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <noscript><p class="conteneur">Ce site a besoin de JavaScript pour afficher son contenu.</p></noscript>
+    <section class="bandeau">
+      <div class="conteneur bandeau__ligne">
+        <div>
+          <h1>Curriculum vitæ</h1>
+          <p id="cv-resume"></p>
+        </div>
+        <button class="bouton" type="button" id="cv-pdf" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Télécharger le CV (PDF)
+        </button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur">
+        <div class="onglets" role="tablist" aria-label="Sections du CV">
+          <button type="button" role="tab" aria-selected="true" aria-controls="cv-experience" id="onglet-experience">Expérience</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cv-vacations" id="onglet-vacations" tabindex="-1" hidden>Enseignement et vacations</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cv-examens" id="onglet-examens" tabindex="-1" hidden>Activités liées aux examens nationaux</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cv-formation" id="onglet-formation" tabindex="-1">Formation</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cv-competences" id="onglet-competences" tabindex="-1">Compétences</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="cv-langues" id="onglet-langues" tabindex="-1">Langues</button>
+        </div>
+        <div class="panneau" role="tabpanel" id="cv-experience" aria-labelledby="onglet-experience">
+          <ol class="chronologie" id="liste-experience"></ol>
+        </div>
+        <div class="panneau" role="tabpanel" id="cv-vacations" aria-labelledby="onglet-vacations" hidden>
+          <ol class="chronologie" id="liste-vacations"></ol>
+        </div>
+        <div class="panneau" role="tabpanel" id="cv-examens" aria-labelledby="onglet-examens" hidden>
+          <ol class="chronologie" id="liste-examens"></ol>
+        </div>
+        <div class="panneau" role="tabpanel" id="cv-formation" aria-labelledby="onglet-formation" hidden>
+          <ol class="chronologie" id="liste-formation"></ol>
+        </div>
+        <div class="panneau" role="tabpanel" id="cv-competences" aria-labelledby="onglet-competences" hidden>
+          <div class="grille-competences" id="liste-competences"></div>
+        </div>
+        <div class="panneau" role="tabpanel" id="cv-langues" aria-labelledby="onglet-langues" hidden>
+          <table class="tableau">
+            <thead><tr><th scope="col">Langue</th><th scope="col">Niveau</th></tr></thead>
+            <tbody id="liste-langues"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <article class="cv-impression" id="cv-impression"></article>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__ligne">
+      <p>© <span id="pied-annee"></span> <span data-site="nom">Hamid El Bourakkadi</span> - <span data-site="titre">Docteur en informatique</span></p>
+      <p class="pied__liens" id="pied-liens"></p>
+    </div>
+  </footer>
+</body>
+</html>
