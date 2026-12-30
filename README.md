@@ -1,4 +1,4 @@
-# Site académique - Hamid El Bourakkadi
+# Site académique - Hassan Tabti
 
 Site dynamique : tout le contenu est dans une base PostgreSQL et se modifie depuis
 une administration protégée par mot de passe, à l'adresse `/admin`.

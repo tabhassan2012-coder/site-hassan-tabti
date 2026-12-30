@@ -82,7 +82,7 @@
     `<li><strong>${e(s.intitule)}</strong><span>${e(s.detail)}</span></li>`));
   remplir('photo', () => (SITE.photo
     ? `<img class="photo" src="${e(SITE.photo)}" alt="Photo de ${e(SITE.nom)}" width="160" height="160">`
-    : '<div class="photo photo--initiales" aria-hidden="true">HE</div>'));
+    : '<div class="photo photo--initiales" aria-hidden="true">HT</div>'));
   remplir('liens-pro', () => liste(SITE.liens, (l) => {
     const contenu = `${icone(l.icone)} ${e(l.nom)}`;
     return `<li>${l.url ? externe(l.url, contenu)
